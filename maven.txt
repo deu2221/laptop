@@ -15,6 +15,7 @@ mvn test
 mvn package
 
 ls target
+java -jar (targetname)
 
 tree
 
