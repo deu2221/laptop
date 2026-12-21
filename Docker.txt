@@ -1,0 +1,20 @@
+***Docker***
+# mkdir my-apache-project
+# cd my-apache-project
+# nano index.html
+     <html>
+        <body>
+           <h1>hello Docker</h1>
+       </body>
+   </html>
+
+# nano Dockerfile
+     FROM httpd:2.4
+     COPY index.html /usr/local/apache2/htdocs/
+
+# sudo docker build -t myimage .
+# sudo docker images
+# sudo docker run -p 8046:80 -d myimage
+# sudo docker ps
+# sudo docker stop <container_id>
+# sudo docker rm <container_id>

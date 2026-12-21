@@ -1,0 +1,23 @@
+mvn -version
+
+mvn archetype:generate -DgroupId=com.demo -DartifactId=MyProject -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+
+cd MyProject
+
+nano pom.xml
+
+nano pom.xml
+
+mvn compile
+
+mvn test
+
+mvn package
+
+ls target
+
+tree
+
+mvn clean
+
+mvn install

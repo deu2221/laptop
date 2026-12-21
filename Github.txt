@@ -1,0 +1,22 @@
+# git clone <github-repository-url>
+# cd laptop
+# touch index.html
+              add a html file
+# git status
+# git add index.html
+# git commit -m "v1"
+# git branch fe
+# git checkout fe
+# touch style.css
+# git add style.css
+# git commit -m "css file"
+# git push  origin fe
+      user name:
+      password : tokan
+
+      merge : in GitHub
+ 
+# git checkout main
+# git pull origin main
+# git log
+
